@@ -3,7 +3,7 @@ import sbt._
 object Dependencies {
 
   object Versions {
-    val pekko = "1.7.1"
+    val pekko = "2.0.0"
   }
 
   val core: Seq[ModuleID] = Seq(
